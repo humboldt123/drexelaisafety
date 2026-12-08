@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suggested readings · Drexel AI Safety</title>
+<meta name="claude:search" content="Suggested readings page for Drexel AI Safety, a student reading group. A single serif column of essays and papers grouped by theme, each with author, source and a one-line note. Reading list in the style of a research lab's minimal homepage.">
+<meta name="description" content="Essays and papers to read before a Drexel AI Safety meeting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Same system as index.html: white, charcoal ink, Chakra Petch wordmark, Iowan serif body, Inter UI, 680px column. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--fg:light-dark(#282828,#e9e7e4);--fg1:light-dark(#3c3836,#d6d3cf);--fg4:light-dark(#676767,#9a9793);--rule:light-dark(#e6e6e4,#2c2c2c);--sans:Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Iowan Old Style","Iowan Old Style BT","Palatino Linotype",Palatino,Georgia,serif;overflow-x:clip}
+a{color:var(--fg);text-underline-offset:.2em;text-decoration-color:color-mix(in srgb,var(--fg) 30%,transparent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{height:54px;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:0 1.25rem}
+.home{font:500 17px/1 "Chakra Petch",sans-serif;letter-spacing:1.7px;text-transform:uppercase;color:var(--fg4);text-decoration:none}
+.top nav{display:flex;gap:1.75rem;flex-wrap:wrap}
+.top nav a{font:400 15px/1 var(--sans);letter-spacing:-.01em;color:var(--fg1);text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+</style>
+<header class="top">
+  <a class="home" href="index.html">Drexel AI Safety</a>
+  <nav><a href="index.html#about">About</a><a href="index.html#meetings">Meetings</a><a href="readings.html">Readings</a><a href="index.html#join">Join</a></nav>
+</header>
+
+<style>
+main{max-width:712px;margin:0 auto;padding:2.5rem 1rem 1rem;animation:fade .6s ease-in-out}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+h1{font:400 2rem/1.15 var(--sans);letter-spacing:-.02em;text-align:center;text-wrap:balance;margin:0 0 1.5rem}
+.intro{margin:0 0 1rem}
+h2{font:400 1.4rem/1.3 var(--sans);letter-spacing:-.02em;margin:3rem 0 .75rem}
+ol{list-style:none;margin:0;padding:0}
+li{padding:1rem 0;border-bottom:1px solid var(--rule)}
+li:last-child{border-bottom:0}
+.t{font-size:1.05rem}
+.by{display:block;font:400 14px/1.5 var(--sans);color:var(--fg4);margin:.15rem 0 .35rem}
+li p{margin:0}
+</style>
+<main>
+  <h1>Suggested readings</h1>
+  <p class="intro">Good places to start if you want to know what we argue about. None of this is required before a meeting, and you don't need to agree with any of it.</p>
+
+  <h2>Start here</h2>
+  <ol>
+    <li><a class="t" href="https://80000hours.org/problem-profiles/artificial-intelligence/">Preventing an AI-related catastrophe</a><span class="by">80,000 Hours · problem profile</span><p>The standard overview of why some people think advanced AI is among the biggest risks we face, and what working on it looks like.</p></li>
+    <li><a class="t" href="https://ai-2027.com/">AI 2027</a><span class="by">Daniel Kokotajlo, Scott Alexander et al. · 2025</span><p>One concrete, month-by-month story of how the next few years could go. Easier to argue with than an abstract argument.</p></li>
+  </ol>
+
+  <h2>Why it's hard</h2>
+  <ol>
+    <li><a class="t" href="https://slatestarcodex.com/2014/07/30/meditations-on-moloch/">Meditations on Moloch</a><span class="by">Scott Alexander · Slate Star Codex · 2014</span><p>Why competition can push everyone toward outcomes nobody wants. The background for most arguments about AI races.</p></li>
+    <li><a class="t" href="https://www.lesswrong.com/lw/no/how_an_algorithm_feels_from_inside/">How An Algorithm Feels From Inside</a><span class="by">Eliezer Yudkowsky · LessWrong · 2008</span><p>A short classic on how the structure of a mind shapes what seems obvious to it. A good first LessWrong post.</p></li>
+  </ol>
+
+  <h2>Looking inside models</h2>
+  <ol>
+    <li><a class="t" href="https://transformer-circuits.pub/2022/toy_model/index.html">Toy Models of Superposition</a><span class="by">Anthropic · 2022</span><p>Why a network can store more concepts than it has neurons, and why that makes reading its mind hard. Has a Colab notebook you can run.</p></li>
+    <li><a class="t" href="https://arxiv.org/abs/2501.16615">Sparse Autoencoders Trained on the Same Data Learn Different Features</a><span class="by">Gonçalo Paulo, Nora Belrose · 2025</span><p>Change the random seed and you get a different set of "features". A useful check on how much interpretability tools really tell us.</p></li>
+  </ol>
+
+  <h2>Strategy</h2>
+  <ol>
+    <li><a class="t" href="https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura">Against SURA</a><span class="by">Scott Alexander · LessWrong · 2026</span><p>An argument against safety-minded labs stopping on their own, and for coordinated stopping instead. Long, and good to disagree with.</p></li>
+  </ol>
+
+  <h2>What to do about it</h2>
+  <ol>
+    <li><a class="t" href="https://ceselder.substack.com/p/pivot-to-ai-safety-i-beg-you">Pivot to AI safety, I beg you</a><span class="by">Celeste · Substack · 2026</span><p>The field is short on people. A case for switching, with a long list of things that need doing.</p></li>
+    <li><a class="t" href="https://space.ong.ac/escaping-flatland">Escaping Flatland</a><span class="by">Euan Ong</span><p>How students get funneled into whatever career path companies make most visible, and how to step off it.</p></li>
+    <li><a class="t" href="https://slatestarcodex.com/2014/03/24/should-you-reverse-any-advice-you-hear/">Should You Reverse Any Advice You Hear?</a><span class="by">Scott Alexander · Slate Star Codex · 2014</span><p>Advice reaches the people who need it least. Worth reading before you take any of the above too seriously.</p></li>
+  </ol>
+</main>
+
+<style>
+footer{max-width:952px;margin:9rem auto 0;padding:0 1.25rem 2rem;color:var(--fg4);font:400 14px/1.6 var(--sans)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1.5rem 2rem;border-top:1px solid var(--rule);padding-top:2rem}
+.cols h4{font-weight:500;color:var(--fg1);margin:0 0 .5rem;font-size:14px}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols a{color:var(--fg4);text-decoration:none}
+.cols a:hover{text-decoration:underline}
+.copy{margin-top:2.5rem}
+</style>
+<footer>
+  <div class="cols">
+    <div><h4>Group</h4><ul><li><a href="index.html#about">About</a></li><li><a href="index.html#meetings">Meetings</a></li><li><a href="readings.html">Suggested readings</a></li></ul></div>
+    <div><h4>Reading</h4><ul><li><a href="https://www.lesswrong.com/">LessWrong</a></li><li><a href="https://www.alignmentforum.org/">Alignment Forum</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="https://discord.gg/PLACEHOLDER">Discord</a></li><li><a href="mailto:vvm33@drexel.edu">Email</a></li></ul></div>
+  </div>
+  <div class="copy">Drexel AI Safety © 2026. A student group at Drexel University.</div>
+</footer>
+</body>
+</html>
